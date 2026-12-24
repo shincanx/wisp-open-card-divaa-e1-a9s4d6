@@ -15,7 +15,7 @@ and GCD live in `holes/hole01.py` … `holes/hole10.py`, each a small
 correct program. Their real file sizes total **454 bytes**
 (OUT 241 + IN 213).
 
-`draw_card.py` (Pillow) draws `card.png` — 1024×1024, cream programme
+`tools/draw_card.py` (Pillow) draws `card.png` — 1024×1024, cream programme
 paper, double-ruled border, serif masthead, OUT/IN score panels with
 dotted leaders, a red pin flag and a dotted wisp trail — reading the
 byte counts straight from the hole files. `main.py` (standard library
@@ -24,7 +24,7 @@ only) copies `card.png` to `$MAKEFUN_OUTPUT_DIR/entry.png`.
 ## Run
 
 ```sh
-python3 draw_card.py            # redraw card.png (needs Pillow)
+python3 tools/draw_card.py      # redraw card.png (needs Pillow)
 MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
