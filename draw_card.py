@@ -182,7 +182,8 @@ def main():
     flag(d, 852, 818)
     centered(d, W / 2, 952, "Card signed in the clubhouse · bytes counted from holes/hole01–10.py",
              font(SERIF_I, 22), MUTED)
-    img.save(os.path.join(HERE, "card.png"), optimize=True)
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", HERE)
+    img.save(os.path.join(out_dir, "card.png"), optimize=True)
     print(f"holes={sizes} out={out_total} in={in_total} total={total}")
 
 
